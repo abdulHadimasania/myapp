@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "$2b$12$2usids03nCIQbEKt19g7puII6zv4Mt20b.215V0WIqYUYfEoXGOK2",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "abcd",
+    "password": "$2b$12$Hx1AW2AU5TgAN49mi0RrNu2c0SXaEqJTXAbnZ8dBtpiYK4fEKrTFK",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "username": "qwerty",
+    "password": "$2b$12$fsdRvT0.OYEetyYBMfDP8ey2Age2NMs1SExP908kibSzXaRzAM2fW",
+    "role": "user"
+  }
+]
